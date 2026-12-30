@@ -44,4 +44,4 @@ I'm particularly interested in understanding how software works under the hood a
 
 I'm open to internships, collaborative projects and interesting engineering challenges.
 
-[GitHub](https://github.com/VsrCube)
+<a href="https://github.com/VsrCube"><img src="https://skillicons.dev/icons?i=github" width="36" height="36" alt="GitHub"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/vedansh-shrivastava-cubez/"><img src="https://skillicons.dev/icons?i=linkedin" width="36" height="36" alt="LinkedIn"></a>
