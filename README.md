@@ -40,16 +40,6 @@ I'm particularly interested in understanding how software works under the hood a
 - Learn game development using Unreal Engine.
 - Explore internship opportunities in AI/ML and cloud engineering.
 
-## GitHub Activity
-
-| Public projects | Stars across projects | Most-used languages by code size |
-| :---: | :---: | :---: |
-| [8](https://github.com/VsrCube?tab=repositories&type=source) | 9 | HTML and JavaScript |
-
-<sub>December 2026 snapshot of original public repositories, excluding this profile and forks.</sub>
-
-[View my contribution graph](https://github.com/VsrCube#year-link-2026)
-
 ## Connect
 
 I'm open to internships, collaborative projects and interesting engineering challenges.
